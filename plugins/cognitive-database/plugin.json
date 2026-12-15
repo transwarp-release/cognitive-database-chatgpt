@@ -1,0 +1,97 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "cognitive-database",
+  "version": "0.2.2-rc.2",
+  "description": "Analyze data and verify facts with Transwarp Cognitive GPU Database Powered by NVIDIA. Search enterprise knowledge and add documents to existing Knowledge Volumes.",
+  "author": {
+    "name": "Transwarp",
+    "url": "https://transwarp-cloud.com/"
+  },
+  "homepage": "https://transwarp-cloud.com/chatgpt-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "Cognitive Database",
+    "CognitiveDB",
+    "Transwarp",
+    "星环科技",
+    "星环",
+    "星環科技",
+    "星環",
+    "GPU SQL",
+    "data analytics",
+    "database",
+    "warehouse"
+  ],
+  "extensions": {
+    "com.openai": {
+      "dependencies": [
+        {
+          "name": "data-analytics",
+          "marketplace": "oai-maintained-plugins",
+          "isRequired": false,
+          "categories": [
+            "Business Intelligence"
+          ]
+        }
+      ],
+      "interface": {
+        "displayName": "Cognitive Database",
+        "shortDescription": "GPU-accelerated data analytics",
+        "category": "Data & Analytics",
+        "capabilities": [
+          "Data Analysis",
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "Based on what you know about me, find an interesting angle in the shared datasets, query it, and visualize the results.",
+          "I'd like to explore [File Name]. Help me upload it and highlight the key insights.",
+          "I want to try OfficeQA. Walk me through asking questions about a financial document."
+        ],
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/listing-logo.png",
+        "brandColor": "#B27055",
+        "privacyPolicyURL": "https://account.transwarp-cloud.com/legal/privacy",
+        "developerName": "Transwarp Technology (Singapore) Pte. Ltd.",
+        "websiteURL": "https://transwarp-cloud.com/",
+        "longDescription": "With Transwarp Cognitive GPU Database Powered by NVIDIA, verify facts against your private and shared datasets and documents and analyze large datasets with GPU-accelerated SQL. Search enterprise knowledge in Knowledge Volumes across document formats, publish documents to existing Knowledge Volumes, and combine evidence from published documents and structured data in your selected Space.",
+        "termsOfServiceURL": "https://account.transwarp-cloud.com/legal/terms"
+      },
+      "requires_local_executor": false,
+      "publication": {
+        "release_notes": "Explore sample data, import a local data file, or start an OfficeQA financial document task with three starter prompts. Ask to try Cognitive Database to choose a guided experience, your first question, and a Space in chat. This update also improves chart styling, read-only SQL confirmation and Knowledge Warehouse guidance.",
+        "countries": [],
+        "translations": {
+          "zh-CN": {
+            "subtitle": "GPU 加速数据分析",
+            "description": "星环科技的 Cognitive Database（CognitiveDB）帮助你用自然语言和 GPU 加速的 SQL 分析数据。你可以导入本地数据文件和知识文档，探索已连接的数据，并将结果转化为图表和仪表板。"
+          },
+          "zh-TW": {
+            "subtitle": "GPU 加速資料分析",
+            "description": "星環科技的 Cognitive Database（CognitiveDB）協助您以自然語言和 GPU 加速的 SQL 分析資料。您可以匯入本機資料檔案與知識文件、探索已連線的資料，並將結果轉成圖表和儀表板。"
+          },
+          "zh-HK": {
+            "subtitle": "GPU 加速數據分析",
+            "description": "星環科技的 Cognitive Database（CognitiveDB）協助您以自然語言和 GPU 加速的 SQL 分析數據。您可以匯入本機數據檔案及知識文件、探索已連接的數據，並將結果轉化為圖表及儀表板。"
+          },
+          "es": {
+            "subtitle": "Análisis acelerado por GPU",
+            "description": "Usa Cognitive Database de Transwarp para explorar datos en lenguaje natural y ejecutar SQL acelerado por GPU. Analiza los datos a los que tienes acceso en un espacio conectado, importa archivos de datos locales o añade documentos a un volumen de conocimiento. Detecta tendencias y convierte los resultados de tus consultas en gráficos y paneles."
+          },
+          "tr": {
+            "subtitle": "GPU hızlandırmalı veri analizi",
+            "description": "Transwarp Cognitive Database ile verileri doğal dille keşfedin ve GPU hızlandırmalı SQL sorguları çalıştırın. Bağlı bir alanda erişebildiğiniz verileri analiz edin, yerel veri dosyalarını içe aktarın veya bir bilgi birimine belge ekleyin. Eğilimleri belirleyin ve sorgu sonuçlarını grafiklere ve panolara dönüştürün."
+          },
+          "ja": {
+            "subtitle": "GPU で高速化するデータ分析",
+            "description": "Transwarp Cognitive Database で自然言語を使ってデータを探索し、GPU で高速化された SQL を実行できます。接続済みのスペースでアクセス権のあるデータを分析したり、ローカルのデータファイルを取り込んだり、ナレッジボリュームに文書を追加したりできます。傾向を見つけ、クエリ結果をグラフやダッシュボードにまとめましょう。"
+          },
+          "th": {
+            "subtitle": "วิเคราะห์ข้อมูลด้วย GPU",
+            "description": "ใช้ Transwarp Cognitive Database เพื่อสำรวจข้อมูลด้วยภาษาธรรมชาติและเรียกใช้ SQL ที่เร่งการประมวลผลด้วย GPU วิเคราะห์ข้อมูลที่คุณมีสิทธิ์เข้าถึงในสเปซที่เชื่อมต่อ นำเข้าไฟล์ข้อมูลจากเครื่อง หรือเพิ่มเอกสารลงในโวลุ่มความรู้ ค้นหาแนวโน้มและแปลงผลการสืบค้นเป็นแผนภูมิและแดชบอร์ด"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "CognitiveDB Knowledge Search"
+  short_description: "Search and read CognitiveDB Knowledge Volumes with citations"
+  default_prompt: "Use $cognitivedb-knowledge-search to discover, search, and read CognitiveDB Knowledge Volume documents with grounded citations."
